@@ -2,12 +2,12 @@ Hey there! 👋
 
 I'm Amira, a USC student studying Intelligence & Cyber Operations with a minor in User Experience, and I'm also pursuing a Master's in Cyber Security Engineering.
 
-I'm interested in cybersecurity policy, privacy, incident response, and threat intelligence, especially work that connects technical security with real-world impact, fairness, and the protection of communities.
+**I'm interested in** cybersecurity policy, privacy, incident response, and threat intelligence, especially work that connects technical security with real-world impact, fairness, and the protection of communities.
 
 Currently, I'm building my skills through cybersecurity coursework, hands-on forensic labs, research, and my Information Security internship at Keck Medicine of USC, where I support work related to security policy, compliance, GRC, and cybersecurity operations. I also work on projects involving digital forensics, vulnerability research, and security analysis. I enjoy working across cybersecurity, data analysis, and design, using tools like Python, R, SQL, Linux, EnCase, Autopsy, GitHub, Figma, and Excel.
 
-🔍 What I'm Currently Working On:
-- Digital forensics and macOS/iOS investigations
+**🔍 What I'm Currently Working On:
+**- Digital forensics and macOS/iOS investigations
 - Security policy, GRC and threat intelligence reporting
 - UX-centered technology projects
 
